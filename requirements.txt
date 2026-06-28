@@ -1,0 +1,6 @@
+transformer-lens
+transformers==4.46.0
+scikit-learn
+matplotlib
+numpy
+jupyter
